@@ -1,0 +1,10 @@
+services:
+  webappum:
+    image: ${WEBAPPUM_IMAGE:-jvitor83/webappum}
+    ports:
+      - "8080:8080"
+
+  webappdois:
+    image: ${WEBAPPDOIS_IMAGE:-jvitor83/webappdois}
+    ports:
+      - "3000:3000"
